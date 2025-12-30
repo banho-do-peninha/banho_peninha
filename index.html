@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <meta name="description" content="Banho do Peninha em Manaus: O melhor lazer para sua família no Coroado. Piscinas naturais, ambiente seguro, comida regional e muita diversão. Venha conhecer!">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+    <title>Banho do Peninha - Diversão para toda família</title>
+</head>
+<body>
+
+<div id="toast-notification" class="toast-notification">
+    <i class="fas fa-check-circle toast-icon"></i>
+    <span id="toast-text">Mensagem enviada com sucesso!</span>
+</div>   
+
+<div id="loader-overlay" class="loader-overlay">
+    <img src="images/peninha_tonto.png" alt="Carregando..." class="loader-image-peninha">
+    <p class="loader-text">Carregando o Banho do Peninha...</p>
+</div>
+
+<a href="https://wa.me/5592992952425?text=Olá!%20Vim%20pelo%20site%20e%20gostaria%20de%20informações%20sobre%20o%20Banho%20do%20Peninha." class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<header>
+    <div class="interface">
+        <div class="logo">
+            <a href="#inicio">
+                <img src="images/logo_peninha.png" height="100px" width="80px" alt="Logo Banho do Peninha">
+            </a>
+        </div><nav class="menu-desktop">
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#precos">Preços</a></li>
+                <li><a href="#localizacao">Local</a></li>
+                <li><a href="#documentacoes">Documentações</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+        <div class="menu-mobile">
+            <i class="fas fa-bars" id="menu-toggle"></i>
+        </div>
+
+        <div class="btn-contato">
+            <a href="https://wa.me/5592992952425?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20o%20Banho%20do%20Peninha." target="_blank">
+                <button><i class="fab fa-whatsapp"></i> Contato</button>
+            </a>
+        </div></div></header>
+
+<nav class="menu-mobile-nav" id="mobile-nav">
+    <ul>
+        <li><a href="#inicio" onclick="closeMenu()">Início</a></li>
+        <li><a href="#sobre" onclick="closeMenu()">Sobre</a></li>
+        <li><a href="#servicos" onclick="closeMenu()">Serviços</a></li>
+        <li><a href="galeria.html" target="_blank" onclick="closeMenu()">Galeria <i class="fas fa-external-link-alt" style="font-size: 0.8em; margin-left: 5px; opacity: 0.7;"></i></a></li>
+        <li><a href="#precos" onclick="closeMenu()">Preços</a></li>
+        <li><a href="#localizacao" onclick="closeMenu()">Local</a></li>
+        <li><a href="documentacoes.html" target="_blank" onclick="closeMenu()">Documentações <i class="fas fa-external-link-alt" style="font-size: 0.8em; margin-left: 5px; opacity: 0.7;"></i></a></li>
+        <li><a href="#contato" onclick="closeMenu()">Contato</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section class="topo-do-site" id="inicio">
+        <div class="interface">
+            <div class="flex">
+                <div class="txt-topo-site">
+                    <h1>SEJA BEM-VINDO AO <span>BANHO DO PENINHA</span></h1>
+                    <p>Venha viver momentos inesquecíveis no Banho do Peninha! O lugar perfeito para todas as idades,
+                     onde a tranquilidade da natureza se encontra com a alegria em família. Aproveite águas cristalinas,
+                     sombra fresca, atendimento acolhedor e um cardápio caprichado com bebidas geladas e comidas saborosas.
+                      Venha relaxar, se divertir e criar memórias especiais com quem você ama!</p>
+
+                     <div class="btn-contato-container">
+                        <div class="btn-contato">
+                            <a href="https://wa.me/5592992952425?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20o%20Banho%20do%20Peninha." target="_blank">
+                                <button><i class="fab fa-whatsapp"></i> Entre em contato</button>
+                            </a>
+                        </div>
+                        <div class="redes-sociais-inicio">
+                            <a href="https://www.facebook.com/profile.php?id=61568732690638" target="_blank" title="Facebook">
+                                <i class="fab fa-facebook"></i>
+                            </a>
+                            <a href="https://www.instagram.com/banho.peninha" target="_blank" title="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                     </div>
+                </div><div class="img-topo-site">
+                    <img src="images/chamando_os_clientes.jpeg" alt="Chamando os clientes">
+                </div></div></div></section><section class="sobre" id="sobre">
+        <div class="interface">
+            <h2>Sobre o Banho do Peninha</h2>
+            <div class="flex">
+                <div class="txt-sobre">
+                    <h3>Nossa História</h3>
+                    <p>O Banho do Peninha nasceu do sonho de criar um espaço onde famílias pudessem se reunir e desfrutar de
+                     momentos especiais. Fundado em 2022, nos tornamos referência em lazer na região.</p>
+                    
+                    <h3>Nossos Diferenciais</h3>
+                    <ul>
+                        <li><i class="fas fa-water"></i> Águas cristalinas e tratadas</li>
+                        <li><i class="fas fa-tree"></i> Ambiente natural preservado</li>
+                        <li><i class="fas fa-utensils"></i> Cardápio variado e saboroso</li>
+                        <li><i class="fas fa-shield-alt"></i> Segurança em primeiro lugar</li>
+                        <li><i class="fas fa-heart"></i> Atendimento familiar e acolhedor</li>
+                    </ul>
+                </div>
+                <div class="img-sobre">
+                    <iframe src="https://www.youtube.com/embed/4iABECPSHYo?si=RZ5llh9aWPibj3Qv"
+                     title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media;
+                     gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen
+                     style="width: 100%; height: 315px;"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="servicos" id="servicos">
+        <div class="interface">
+            <h2>Nossos Serviços</h2>
+            <div class="servicos-grid">
+                <div class="servico-item">
+                    <i class="fas fa-swimming-pool"></i>
+                    <h3>Piscinas</h3>
+                    <p>Piscinas para adultos e crianças com diferentes profundidades, todas com água cristalina e tratamento adequado.</p>
+                </div>
+                <div class="servico-item">
+                    <i class="fas fa-gamepad"></i>
+                    <h3>Área de Lazer</h3>
+                    <p>Espaços recreativos com jogos, quadras esportivas e áreas de descanso para toda a família.</p>
+                </div>
+                <div class="servico-item">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Alimentação</h3>
+                    <p>Cardápio completo com pratos regionais, lanches, bebidas geladas e opções para todos os gostos.</p>
+                </div>
+                <div class="servico-item">
+                    <i class="fas fa-birthday-cake"></i>
+                    <h3>Eventos</h3>
+                    <p>Espaço ideal para aniversários, confraternizações e eventos especiais com estrutura completa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="galeria" id="galeria">
+        <div class="interface">
+            <h2>Galeria de Fotos</h2>
+            <div class="mobile-message">
+                <p class="mobile-text">📸 <strong>Mergulhe em nossas memórias!</strong> Toque no botão abaixo para ver momentos mágicos que fazem do Banho do Peninha um lugar especial. Cada foto conta uma história de diversão! 🌊✨</p>
+                <a href="galeria.html" class="mobile-link" target="_blank">Galeria</a>
+            </div>
+            <style>
+                .mobile-message {
+                    display: none;
+                }
+                @media screen and (max-width: 768px) {
+                    .mobile-message {
+                        display: block;
+                        margin: 15px 0 30px;
+                        padding: 15px;
+                        background: rgba(255, 255, 255, 0.1);
+                        border-radius: 10px;
+                        border-left: 4px solid var(--primary-color);
+                    }
+                    .mobile-text {
+                        color: var(--text-light);
+                        font-size: 0.95rem;
+                        line-height: 1.5;
+                        margin: 0;
+                        text-align: center;
+                    }
+                }
+            </style>
+            <div class="galeria-container desktop-only">
+                <div class="galeria-item">
+                    <img src="images/clientes_4.jpeg" alt="Vista geral">
+                </div>
+                <div class="galeria-item">
+                    <img src="images/clientes_3.jpeg" alt="Vista geral">
+                </div>
+                <div class="galeria-item">
+                    <img src="images/clientes_5.jpeg" alt="Vista geral">
+                </div>
+                <div class="galeria-item">
+                    <img src="images/piscina_1.jpeg" alt="Piscina principal_1">
+                </div>
+ 
+                <div class="galeria-item galeria-video">
+                    <video autoplay loop muted playsinline class="video-evento">
+                        <source src="evento.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+                <div class="galeria-item">
+                    <img src="images/piscina_2.jpeg" alt="Piscina primcipal_2">
+                </div>
+                 <div class="galeria-item">
+                    <img src="images/comida_feijoada.jpeg" alt="Comida feijoada">
+                </div>
+                <div class="galeria-item">
+                    <img src="images/comida_assados.jpeg" alt="Comida assados">
+                </div>
+                <div class="galeria-item">
+                    <img src="images/clientes_6.jpeg" alt="Vista geral">
+                </div>
+                <div class="galeria-item">
+                    <img src="images/clientes_2.jpeg" alt="Vista geral">
+                </div>
+                <div class="galeria-item">
+                    <img src="images/clientes_1.jpeg" alt="Vista geral">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="precos" id="precos">
+        <div class="interface">
+            <h2>Preços e Pacotes</h2>
+            <div class="precos-grid">
+                <div class="preco-item">
+                    <h3>Entrada Individual</h3>
+                    <div class="preco">R$ 10,00</div>
+                    <ul>
+                        <li>Acesso a todas as piscinas</li>
+                        <li>Uso das áreas de lazer</li>
+                    </ul>
+                </div>
+                <div class="preco-card pacote-cardapio">
+                    <img class="cardapio-img" src="images/cardapio.jpeg" alt="Cardápio do Banho do Peninha">
+                </div>
+                <div class="preco-item">
+                    <h3>Criança (até 12 anos)</h3>
+                    <div class="preco">R$ 5,00</div>
+                    <ul>
+                        <li>Acesso a todas as piscinas</li>
+                        <li>Área infantil especial</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="obs">*Preços válidos para dias comuns. Sujeito a alterações em dias de evento.</p>
+        </div>
+    </section>
+
+    <section class="localizacao" id="localizacao">
+        <div class="interface">
+            <h2>Localização</h2>
+            <div class="flex">
+                <div class="info-local">
+                    <h3>Endereço</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Beco da Esperança, 14<br>
+                    Coroado, Manaus - AM<br>
+                    CEP: 69082-711</p>
+                    
+                    <h3>Horário de Funcionamento</h3>
+                    <p><i class="fas fa-clock"></i> Quarta a Domingo<br>
+                    10h às 20h</p>
+                    
+                    <h3>Contato</h3>
+                    <p><i class="fas fa-phone"></i> (92) 99295-2425<br>
+                    <i class="fab fa-whatsapp"></i> (92) 99295-2425<br>
+                    <i class="fas fa-envelope"></i> neto.fernandoalcm@gmail.com</p>
+                </div>
+                <div class="mapa">
+                   <iframe src="https://maps.google.com/maps?q=Beco+da+Esperan%C3%A7a,+14+-+Coroado,+Manaus+-+AM&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                   style="border:0; width: 100%; height: 450px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ <section class="depoimentos">
+        <div class="interface">
+            <h2>O que nossos clientes dizem</h2>
+            <div class="depoimentos-grid">
+                <div class="depoimento-item">
+                    <div class="estrelas">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Lugar maravilhoso para levar a família! As crianças adoraram e nós adultos também nos divertimos muito. Voltaremos com certeza!"</p>
+                    <h4>Maria Silva</h4>
+                </div>
+                <div class="depoimento-item">
+                    <div class="estrelas">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Atendimento excelente e estrutura impecável. A comida é deliciosa e o ambiente muito agradável. Recomendo!"</p>
+                    <h4>João Santos</h4>
+                </div>
+                <div class="depoimento-item">
+                    <div class="estrelas">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Perfeito para eventos! Fizemos o aniversário da nossa filha aqui e foi um sucesso. Toda a família se divertiu!"</p>
+                    <h4>Ana Costa</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="documentacoes" id="documentacoes">
+        <div class="interface">
+            <h2>Documentações Oficiais</h2>
+            <div class="mobile-message">
+                <p class="mobile-text">📋 <strong>Tudo em dia, tudo em ordem!</strong> Acesse abaixo nossos documentos oficiais e comprovantes. Transparência é a nossa garantia de qualidade e confiança. ✅</p>
+                <a href="documentacoes.html" class="mobile-link" target="_blank">Documentações</a>
+            </div>
+            <p class="documentacoes-intro desktop-only">Confira abaixo todos os documentos oficiais do Banho do Peninha, garantindo transparência e conformidade legal para nossos clientes.</p>
+            
+            <div class="documentos-grid">
+                <div class="documento-item">
+                    <div class="documento-icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <div class="documento-info">
+                        <h3>CNPJ - Alteração Contratual</h3>
+                        <p>Documento oficial de alteração contratual da empresa</p>
+                        <a href="documents/cnpj-alteracao.pdf" target="_blank" class="btn-documento">
+                            <i class="fas fa-download"></i> Visualizar PDF
+                        </a>
+                    </div>
+                </div>
+
+                <div class="documento-item">
+                    <div class="documento-icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <div class="documento-info">
+                        <h3>Processo de Alteração</h3>
+                        <p>Processo oficial de alteração empresarial</p>
+                        <a href="documents/processo-alteracao.pdf" target="_blank" class="btn-documento">
+                            <i class="fas fa-download"></i> Visualizar PDF
+                        </a>
+                    </div>
+                </div>
+
+                <div class="documento-item">
+                    <div class="documento-icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <div class="documento-info">
+                        <h3>Inscrição Municipal</h3>
+                        <p>Cartão de inscrição municipal do estabelecimento</p>
+                        <a href="documents/inscricao-municipal.pdf" target="_blank" class="btn-documento">
+                            <i class="fas fa-download"></i> Visualizar PDF
+                        </a>
+                    </div>
+                </div>
+
+                <div class="documento-item">
+                    <div class="documento-icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <div class="documento-info">
+                        <h3>Licença Sanitária</h3>
+                        <p>Licença sanitária para funcionamento do estabelecimento</p>
+                        <a href="documents/licenca-sanitaria.pdf" target="_blank" class="btn-documento">
+                            <i class="fas fa-download"></i> Visualizar PDF
+                        </a>
+                    </div>
+                </div>
+
+                <div class="documento-item">
+                    <div class="documento-icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <div class="documento-info">
+                        <h3>Dispensa CBM</h3>
+                        <p>Documento de dispensa do Corpo de Bombeiros</p>
+                        <a href="documents/dispensa-cbm.pdf" target="_blank" class="btn-documento">
+                            <i class="fas fa-download"></i> Visualizar PDF
+                        </a>
+                    </div>
+                </div>
+
+                <div class="documento-item">
+                    <div class="documento-icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <div class="documento-info">
+                        <h3>Dados de Licenciamento</h3>
+                        <p>Informações completas sobre licenciamento</p>
+                        <a href="documents/dados-licenciamento.pdf" target="_blank" class="btn-documento">
+                            <i class="fas fa-download"></i> Visualizar PDF
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="documentacoes-footer">
+                <p><i class="fas fa-info-circle"></i> Todos os documentos estão atualizados e em conformidade com a legislação vigente.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="contato" id="contato">
+        <div class="interface">
+            <h2>Entre em Contato</h2>
+            <div class="flex">
+                <div class="form-contato">
+                    <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                    
+                        <input type="hidden" name="access_key" value="7eb2f2cd-0694-4dfa-8eb2-2b6e775355f4">
+                        <input type="hidden" name="subject" value="Nova mensagem do site Banho do Peninha">
+                        <input type="hidden" name="from_name" value="Site Banho do Peninha">
+                        
+                        <input type="text" name="nome" placeholder="Seu nome" required>
+                        <input type="email" name="email" placeholder="Seu e-mail" required>
+                        <input type="tel" name="telefone" placeholder="Seu telefone">
+                        <textarea name="mensagem" placeholder="Sua mensagem" rows="5" required></textarea>
+                        
+                        <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+                        
+                        <button type="submit" id="submit-btn"><i class="fas fa-paper-plane"></i> Enviar Mensagem</button>
+
+                    </form>
+                </div>
+
+                <div class="contato-info">
+                    <h3>Fale Conosco</h3>
+                    <div class="contato-item">
+                        <a href="https://wa.me/5592992952425?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20o%20Banho%20do%20Peninha." target="_blank" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 15px;">
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p>(92) 99295-2425</p>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="contato-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telefone</h4>
+                            <p>(92) 99295-2425</p>
+                        </div>
+                    </div>
+                    <div class="contato-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>E-mail</h4>
+                            <p>neto.fernandoalcm@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="redes-sociais">
+                        <h4>Siga-nos</h4>
+                        <a href="https://www.facebook.com/profile.php?id=61568732690638" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/banho.peninha" target="_blank"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="interface">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Banho do Peninha</h3>
+                <p>O melhor lugar para diversão em família</p>
+                <div class="redes-sociais">
+                    <a href="https://www.facebook.com/profile.php?id=61568732690638" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="https://www.instagram.com/banho.peninha" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/5592992952425" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Links Rápidos</h3>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#galeria">Galeria</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contato</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Beco da Esperança, 14<br>Coroado, Manaus - AM</p>
+                <p><i class="fas fa-phone"></i> (92) 99295-2425</p>
+                <p><i class="fas fa-envelope"></i> neto.fernandoalcm@gmail.com</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Horário</h3>
+                <p>Quarta a Domingo<br>10h às 20h</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>© Banho do Peninha. Todos os direitos reservados.</p>
+        </div>
+    </div>
+</footer>
+
+<button id="back-to-top" onclick="scrollToTop()">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+
+<script src="script.js"></script>
+</body>
+</html>

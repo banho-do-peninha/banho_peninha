@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria - Banho do Peninha</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Reset e estilos globais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+            padding-top: 100px;
+        }
+
+        /* Estilo do cabeçalho */
+        header {
+            background-color: #1a5a3f;
+            padding: 15px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-content {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 4%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            text-align: center;
+        }
+
+        .logo a {
+            display: inline-block;
+        }
+
+        .logo img {
+            max-width: 80px;
+            height: auto;
+        }
+
+        .voltar-btn {
+            display: inline-block;
+            background-color: #fff;
+            color: #1a5a3f;
+            padding: 8px 20px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: 2px solid #1a5a3f;
+        }
+
+        .voltar-btn:hover {
+            background-color: #1a5a3f;
+            color: #fff;
+            border-color: #fff;
+        }
+
+        /* Estilo da galeria */
+        .galeria-container {
+            max-width: 1200px;
+            margin: 120px auto 40px;
+            padding: 0 20px;
+        }
+
+        .galeria-titulo {
+            text-align: center;
+            color: #1a5a3f;
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+        }
+
+        .galeria-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 20px 0;
+        }
+
+        .galeria-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            aspect-ratio: 1;
+        }
+
+        .galeria-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .galeria-item img, .galeria-item video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+            cursor: pointer;
+        }
+
+        .galeria-item:hover img, .galeria-item:hover video {
+            transform: scale(1.05);
+        }
+
+        /* Estilo do modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .modal.active {
+            display: flex;
+            opacity: 1;
+        }
+
+        .modal-conteudo {
+            position: relative;
+            max-width: 90%;
+            max-height: 90vh;
+            text-align: center;
+        }
+
+        .modal-conteudo img, .modal-conteudo video {
+            max-width: 100%;
+            max-height: 80vh;
+            border-radius: 10px;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .fechar-modal {
+            position: absolute;
+            top: -40px;
+            right: -40px;
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            background: rgba(0, 0, 0, 0.5);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+
+        .fechar-modal:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: rotate(90deg);
+        }
+
+        .nav-modal {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            color: white;
+            font-size: 30px;
+            cursor: pointer;
+            background: rgba(0, 0, 0, 0.5);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+
+        .nav-modal:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .nav-anterior {
+            left: 20px;
+        }
+
+        .nav-proximo {
+            right: 20px;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .galeria-grid {
+                grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+                gap: 15px;
+            }
+
+            .galeria-titulo {
+                font-size: 2rem;
+                margin-bottom: 20px;
+            }
+
+            .fechar-modal {
+                top: 10px;
+                right: 10px;
+                background: rgba(0, 0, 0, 0.7);
+            }
+
+            .nav-modal {
+                width: 40px;
+                height: 40px;
+                font-size: 24px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .galeria-grid {
+                grid-template-columns: 1fr;
+                gap: 10px;
+            }
+
+            .galeria-titulo {
+                font-size: 1.8rem;
+            }
+        }
+        /* Estilo para o rodapé */
+        footer {
+            background-color: #1a5a3f;
+            color: #fff;
+            padding: 30px 0;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .footer-logo {
+            max-width: 120px;
+            margin-bottom: 20px;
+        }
+
+        .footer-links {
+            margin: 20px 0;
+        }
+
+        .footer-links a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 10px;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: #00ff08;
+        }
+
+        .social-links {
+            margin: 20px 0;
+        }
+
+        .social-links a {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            margin: 0 5px;
+            color: #fff;
+            text-align: center;
+            line-height: 40px;
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background-color: #00ff08;
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            margin-top: 20px;
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/logo_peninha.png" alt="Banho do Peninha">
+                </a>
+            </div>
+            <nav>
+                <a href="index.html" class="voltar-btn">
+                    <i class="fas fa-arrow-left"></i> Voltar para o site
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="galeria-container">
+        <h1 class="galeria-titulo">Galeria de Fotos</h1>
+        
+        <div class="galeria-grid">
+            <div class="galeria-item">
+                <img src="images/clientes_4.jpeg" alt="Vista do Banho do Peninha">
+            </div>
+            <div class="galeria-item">
+                <img src="images/clientes_3.jpeg" alt="Pessoas se divertindo no Banho do Peninha">
+            </div>
+            <div class="galeria-item">
+                <img src="images/clientes_5.jpeg" alt="Área de lazer do Banho do Peninha">
+            </div>
+            <div class="galeria-item">
+                <img src="images/piscina_1.jpeg" alt="Piscina principal do Banho do Peninha">
+            </div>
+            <div class="galeria-item">
+                <video autoplay loop muted playsinline>
+                    <source src="evento.mp4" type="video/mp4">
+                    Seu navegador não suporta o elemento de vídeo.
+                </video>
+            </div>
+            <div class="galeria-item">
+                <img src="images/piscina_2.jpeg" alt="Outro ângulo da piscina principal">
+            </div>
+            <div class="galeria-item">
+                <img src="images/comida_feijoada.jpeg" alt="Feijoada servida no Banho do Peninha">
+            </div>
+            <div class="galeria-item">
+                <img src="images/comida_assados.jpeg" alt="Pratos de comida assada">
+            </div>
+            <div class="galeria-item">
+                <img src="images/clientes_6.jpeg" alt="Clientes aproveitando o Banho do Peninha">
+            </div>
+            <div class="galeria-item">
+                <img src="images/clientes_2.jpeg" alt="Família se divertindo">
+            </div>
+            <div class="galeria-item">
+                <img src="images/clientes_1.jpeg" alt="Momento de diversão no Banho do Peninha">
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal para visualização das imagens -->
+    <div id="modal-galeria" class="modal">
+        <span class="fechar-modal">&times;</span>
+        <div class="modal-conteudo">
+            <span class="nav-modal nav-anterior">&#10094;</span>
+            <img id="imagem-modal" src="" alt="Imagem ampliada">
+            <span class="nav-modal nav-proximo">&#10095;</span>
+        </div>
+    </div>
+
+    <script>
+        // Funções para o modal da galeria
+        document.addEventListener('DOMContentLoaded', function() {
+            const modal = document.getElementById('modal-galeria');
+            const modalImg = document.getElementById('imagem-modal');
+            const fecharModal = document.querySelector('.fechar-modal');
+            const navAnterior = document.querySelector('.nav-anterior');
+            const navProximo = document.querySelector('.nav-proximo');
+            const itensGaleria = document.querySelectorAll('.galeria-item img, .galeria-item video');
+            let indiceAtual = 0;
+
+            // Array para armazenar os itens da galeria
+            const itens = Array.from(itensGaleria);
+
+            // Função para abrir o modal
+            function abrirModal(index) {
+                indiceAtual = index;
+                const item = itens[indiceAtual];
+                
+                // Verifica se é vídeo ou imagem
+                if (item.tagName === 'VIDEO') {
+                    modalImg.style.display = 'none';
+                    // Se já existe um vídeo no modal, remova-o
+                    const videoExistente = document.querySelector('.modal-conteudo video');
+                    if (videoExistente) {
+                        videoExistente.pause();
+                        videoExistente.remove();
+                    }
+                    
+                    // Cria um novo elemento de vídeo
+                    const video = document.createElement('video');
+                    video.src = item.querySelector('source').src;
+                    video.autoplay = true;
+                    video.controls = true;
+                    video.loop = true;
+                    video.style.maxWidth = '100%';
+                    video.style.maxHeight = '80vh';
+                    video.style.borderRadius = '10px';
+                    
+                    // Insere o vídeo antes da imagem (que está escondida)
+                    modalImg.parentNode.insertBefore(video, modalImg);
+                } else {
+                    // Se for imagem, remove qualquer vídeo existente
+                    const videoExistente = document.querySelector('.modal-conteudo video');
+                    if (videoExistente) {
+                        videoExistente.pause();
+                        videoExistente.remove();
+                    }
+                    
+                    modalImg.src = item.src;
+                    modalImg.alt = item.alt || 'Imagem da galeria';
+                    modalImg.style.display = 'block';
+                }
+                
+                modal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+
+            // Função para fechar o modal
+            function fecharModalFunc() {
+                modal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+                
+                // Pausa qualquer vídeo que esteja rodando no modal
+                const video = document.querySelector('.modal-conteudo video');
+                if (video) {
+                    video.pause();
+                }
+            }
+
+            // Função para navegar entre as imagens
+            function navegar(direcao) {
+                indiceAtual += direcao;
+                
+                // Verifica os limites
+                if (indiceAtual >= itens.length) {
+                    indiceAtual = 0;
+                } else if (indiceAtual < 0) {
+                    indiceAtual = itens.length - 1;
+                }
+                
+                // Abre a nova mídia
+                abrirModal(indiceAtual);
+            }
+
+            // Adiciona eventos de clique nas imagens/vídeos da galeria
+            itens.forEach((item, index) => {
+                item.addEventListener('click', () => abrirModal(index));
+                
+                // Para vídeos, adiciona um botão de play sobreposto
+                if (item.tagName === 'VIDEO') {
+                    item.controls = false;
+                    item.muted = true;
+                    
+                    const playButton = document.createElement('div');
+                    playButton.innerHTML = '<i class="fas fa-play"></i>';
+                    playButton.style.position = 'absolute';
+                    playButton.style.top = '50%';
+                    playButton.style.left = '50%';
+                    playButton.style.transform = 'translate(-50%, -50%)';
+                    playButton.style.fontSize = '40px';
+                    playButton.style.color = 'white';
+                    playButton.style.textShadow = '0 0 10px rgba(0,0,0,0.5)';
+                    playButton.style.cursor = 'pointer';
+                    playButton.style.zIndex = '2';
+                    
+                    const container = item.parentElement;
+                    container.style.position = 'relative';
+                    container.appendChild(playButton);
+                    
+                    playButton.addEventListener('click', (e) => {
+                        e.stopPropagation();
+                        abrirModal(index);
+                    });
+                }
+            });
+
+            // Eventos do modal
+            fecharModal.addEventListener('click', fecharModalFunc);
+            navAnterior.addEventListener('click', (e) => {
+                e.stopPropagation();
+                navegar(-1);
+            });
+            navProximo.addEventListener('click', (e) => {
+                e.stopPropagation();
+                navegar(1);
+            });
+
+            // Fechar o modal ao clicar fora da imagem
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) {
+                    fecharModalFunc();
+                }
+            });
+
+            // Navegação pelo teclado
+            document.addEventListener('keydown', (e) => {
+                if (modal.classList.contains('active')) {
+                    if (e.key === 'Escape') {
+                        fecharModalFunc();
+                    } else if (e.key === 'ArrowLeft') {
+                        navegar(-1);
+                    } else if (e.key === 'ArrowRight') {
+                        navegar(1);
+                    }
+                }
+            });
+        });
+    </script>
+
+    <footer>
+        <div class="footer-content">
+            <img src="images/logo_peninha.png" alt="Banho do Peninha" class="footer-logo">
+            <p>O melhor lazer para sua família no Coroado, Manaus</p>
+            
+            <div class="footer-links">
+                <a href="index.html">Início</a>
+                <a href="index.html#sobre">Sobre</a>
+                <a href="index.html#servicos">Serviços</a>
+                <a href="galeria.html">Galeria</a>
+                <a href="documentacoes.html">Documentações</a>
+                <a href="index.html#contato">Contato</a>
+            </div>
+            
+            <div class="social-links">
+                <a href="https://www.facebook.com/profile.php?id=61568732690638" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/banho.peninha" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/5592992952425" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            
+            <div class="copyright">
+                &copy; Banho do Peninha. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Atualiza o ano do copyright
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
